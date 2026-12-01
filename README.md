@@ -117,7 +117,7 @@ AdaCtrl channels this pioneering architecture as your scope-mounted INDI web ser
 
 <div align="center">
 
-<img src=".github/images/namesakes/caroline-herschel.jpg" alt="Caroline Herschel portrait" width="120">
+<img src=".github/images/namesakes/caroline-herschel.png" alt="Caroline Herschel portrait" width="120">
     
 ### `Caroline-V` | [Caroline Herschel](https://en.wikipedia.org/wiki/Caroline_Herschel) (1750–1848)
 
@@ -131,7 +131,7 @@ Caroline-V honors her as your RISC-V inference engine: delivering low-power, hig
 
 <div align="center">
 
-<img src=".github/images/namesakes/elizabeth-feinler.jpg" alt="Elizabeth Feinler portrait" width="120">
+<img src=".github/images/namesakes/elizabeth-feinler.png" alt="Elizabeth Feinler portrait" width="120">
     
 ### `JakeBase` | [Elizabeth "Jake" Feinler](https://en.wikipedia.org/wiki/Jake_Feinler) (1931–present)
 
@@ -145,7 +145,7 @@ JakeBase channels her infrastructure-first philosophy as your central PostgreSQL
 
 <div align="center">
 
-<img src=".github/images/namesakes/margaret-hamilton.jpg" alt="Margaret Hamilton portrait" width="120">
+<img src=".github/images/namesakes/margaret-hamilton.png" alt="Margaret Hamilton portrait" width="120">
     
 ### `MargiStars` / `MargiMaestro` | [Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(scientist)) (1936–2026)
 
@@ -161,7 +161,7 @@ MargiMaestro serves as your lightweight, headless event-driven orchestration eng
 
 <div align="center">
 
-<img src=".github/images/namesakes/radia-perlman.jpg" alt="Radia Perlman portrait" width="120">
+<img src=".github/images/namesakes/radia-perlman.png" alt="Radia Perlman portrait" width="120">
     
 ### `RadiaWrt` | [Radia Perlman](https://en.wikipedia.org/wiki/Radia_Perlman) (1951–present)
 
