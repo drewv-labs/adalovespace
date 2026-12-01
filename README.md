@@ -175,7 +175,7 @@ RadiaWrt embodies this engineering philosophy as your dedicated OpenWrt router �
 
 <div align="center">
 
-🔭 **[DREW-V LABS](https://github.com/drewv-labs)** // Indie Data Systems R&D<br>
+🔭 **[DREW-V LABS](https://github.com/drewv-labs)** // Indie RISC-V Data Systems & Edge AI R&D<br>
 `Simplicity in Architecture · Efficiency in Engineering · Purity in Science · Audacity in Art · Life in Logic`
 
 </div>
