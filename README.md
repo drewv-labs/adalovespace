@@ -1,6 +1,6 @@
 <div align="center">
 
-![AdaLovespace](.github/images/banner.jpeg)
+![AdaLovespace](.github/images/banner.png)
 
 ![Go](https://img.shields.io/badge/Go-1.22+-00ADD8?logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white) ![Arch](https://img.shields.io/badge/Arch-riscv64%20|%20arm64%20|%20x86_64-brightgreen) ![Stack](https://img.shields.io/badge/Stack-RVDK%20|%20CarrierPigeons%20|%20INDI%20|%20PHD2-blueviolet)
 
